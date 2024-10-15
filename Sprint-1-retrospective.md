@@ -10,4 +10,4 @@
 # What Needs Improvements
  - lack of communication;
  - comments in PR;
- - intensively work with tasks;
+ - intensively work with tasks (as an approach - mini team works on one split task);
